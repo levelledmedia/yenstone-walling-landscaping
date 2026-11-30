@@ -206,6 +206,18 @@ PATRICK_SOURCE_SEQUENCE = dict(zip((name for name, _, _, _ in PATRICK_PHOTOS), P
 PHOTOS.update({name: (width, height, alt) for name, width, height, alt in PATRICK_PHOTOS})
 GALLERY_ORDER = [name for name, _, _, _ in PATRICK_PHOTOS] + GALLERY_ORDER
 
+# Photos supplied by Patrick on 30 November 2026 after the boundary-wall job.
+# Keep the full set in Our Work; the strongest four also lead the homepage Recent Work strip.
+NOVEMBER_WALL_PHOTOS = [
+    ('yenstone-lane-stone-wall-coping', 900, 1200, 'A newly capped stone boundary wall running beside a village road'),
+    ('yenstone-garden-side-wall-coping', 900, 1200, 'The garden side of a stone boundary wall with a newly finished coping'),
+    ('yenstone-roadside-stone-wall-worksite', 1200, 900, 'A finished stone boundary wall outside a village house with the Yenstone work truck'),
+    ('yenstone-stoneygate-wall-entrance', 900, 1200, 'A stone wall and entrance beside Stoneygate with a newly finished coping'),
+    ('yenstone-finished-roadside-stone-wall', 1200, 900, 'A long stone boundary wall with a newly finished coping beside a village road'),
+]
+PHOTOS.update({name: (width, height, alt) for name, width, height, alt in NOVEMBER_WALL_PHOTOS})
+GALLERY_ORDER = [name for name, _, _, _ in NOVEMBER_WALL_PHOTOS] + GALLERY_ORDER
+
 # ------------------------------------------------------------------ service copy
 EST = ('Established in 1991', 'Over thirty years of building in stone and landscaping across Somerset, Dorset and Wiltshire.')
 LOCAL = ('Local stone first', 'We match the stone of your house and your lane wherever we can.')
