@@ -206,6 +206,27 @@ PATRICK_SOURCE_SEQUENCE = dict(zip((name for name, _, _, _ in PATRICK_PHOTOS), P
 PHOTOS.update({name: (width, height, alt) for name, width, height, alt in PATRICK_PHOTOS})
 GALLERY_ORDER = [name for name, _, _, _ in PATRICK_PHOTOS] + GALLERY_ORDER
 
+# Curated project photos added to the live gallery in October 2026. Keep these in
+# the build source so rebuilding the page cannot silently remove existing work.
+OCTOBER_CURATED_PHOTOS = [
+    ('yenstone-finished-sandstone-garden', 1200, 900, 'A finished sandstone terrace surrounded by established cottage garden planting'),
+    ('yenstone-finished-cottage-garden', 900, 1200, 'A finished cottage garden with sandstone steps, paths and planted borders'),
+    ('yenstone-restored-garden-wall-gate', 1200, 900, 'A restored traditional stone garden wall beside an iron gate'),
+    ('yenstone-patio-stepping-stone-path', 900, 1200, 'A new sandstone patio leading to a stepping-stone garden path'),
+    ('yenstone-cottage-garden-path', 900, 1200, 'A sandstone path winding through a planted cottage garden'),
+    ('yenstone-courtyard-before-landscaping', 900, 1200, 'A paved courtyard before the landscaping work began'),
+    ('yenstone-cottage-garden-planting', 900, 1200, 'Cottage garden planting beside a newly laid sandstone path'),
+    ('yenstone-sandstone-path-construction', 900, 1200, 'A sandstone path being laid beside a traditional stone house'),
+    ('yenstone-stone-wall-restoration', 900, 1200, 'Traditional stone wall restoration beside a cottage garden'),
+    ('yenstone-landscaped-garden-steps', 900, 1200, 'Sandstone garden steps leading through newly landscaped borders'),
+    ('yenstone-newly-planted-border', 900, 1200, 'A newly planted flower border edged with natural stone'),
+    ('yenstone-sandstone-steps-construction', 900, 1200, 'Sandstone garden steps being built during a landscaping project'),
+    ('yenstone-terrace-steps-groundworks', 900, 1200, 'Terrace and garden steps taking shape during groundworks'),
+    ('yenstone-tree-bed-stone-paving', 900, 1200, 'A young tree set within a landscaped bed beside natural stone paving'),
+]
+PHOTOS.update({name: (width, height, alt) for name, width, height, alt in OCTOBER_CURATED_PHOTOS})
+GALLERY_ORDER = [name for name, _, _, _ in OCTOBER_CURATED_PHOTOS] + GALLERY_ORDER
+
 # Photos supplied by Patrick on 30 November 2026 after the boundary-wall job.
 # Keep the full set in Our Work; the strongest four also lead the homepage Recent Work strip.
 NOVEMBER_WALL_PHOTOS = [
