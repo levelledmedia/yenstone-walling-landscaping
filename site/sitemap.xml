@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Home -->
+  <url><loc>https://www.yenstonewalling.co.uk/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+  <!-- About -->
+  <url><loc>https://www.yenstonewalling.co.uk/about</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Our work -->
+  <url><loc>https://www.yenstonewalling.co.uk/our-work</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Contact -->
+  <url><loc>https://www.yenstonewalling.co.uk/contact</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Landscaping -->
+  <url><loc>https://www.yenstonewalling.co.uk/landscaping</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Dry stone walling -->
+  <url><loc>https://www.yenstonewalling.co.uk/dry-stone-walling</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Lime mortar pointing -->
+  <url><loc>https://www.yenstonewalling.co.uk/lime-mortar-pointing</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Steps and terraces -->
+  <url><loc>https://www.yenstonewalling.co.uk/steps-and-terraces</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Paving and patios -->
+  <url><loc>https://www.yenstonewalling.co.uk/paving-and-patios</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Groundworks -->
+  <url><loc>https://www.yenstonewalling.co.uk/groundworks</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Septic tanks -->
+  <url><loc>https://www.yenstonewalling.co.uk/septic-tanks</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Bespoke ironmongery -->
+  <url><loc>https://www.yenstonewalling.co.uk/bespoke-ironmongery</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Stone cladding -->
+  <url><loc>https://www.yenstonewalling.co.uk/stone-cladding</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <!-- Privacy policy -->
+  <url><loc>https://www.yenstonewalling.co.uk/privacy-policy</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+</urlset>
